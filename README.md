@@ -1,18 +1,19 @@
-## Getting Started
+- METODOS ORDENAMIENTO OBJETOS
+# ESTUDIANTE:
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+- Oliver Valdiviezo
 
-## Folder Structure
+## Metodo de ordenamiento con insersión
 
-The workspace contains two folders by default, where:
+FECHA: 2026-06-05
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+[Este programa permite comparar métodos de ordenamiento insercion para poder ordenar las edades de manera ascendete y los nombres en fomra alfabetica]
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Metodo de ordenamiento con seleción
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+FECHA: 2026-11-05
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+#### DESCRIPCIÓN:
+Dos métodos de ordenamiento por selecion:
+- por campo calculado (getPromedio()) para ordenar los promedios de los estudiantes de manera ascendente 
+- por valor de nombre como campo calculado

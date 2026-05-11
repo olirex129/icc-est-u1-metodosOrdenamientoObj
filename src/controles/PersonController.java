@@ -34,6 +34,65 @@ public class PersonController {
             personas[j+1] = aux;
         }
     }
+
+    public static void sortPersonByAvrNotas(Person[] personas){
+
+        for(int i = 0 ; i < personas.length; i++){
+
+            int index = i;
+
+            for (int j = i+1 ; j < personas.length; j++) {
+                //comparacion para actualizar el index
+                //un if puede no tener las llaves y funciona igual 
+                //pero solo si solo tienen detro algo en una sola linea
+                if(personas[j].getPromedio()<personas[index].getPromedio())
+                    index = j;
+            }
+            // preguntar si el index es diferente a i 
+            // se cambiara la posicion de index a i e index es i
+
+            if(index!= i){
+                Person aux = personas[i];
+                personas[i] = personas[index];
+                personas[index] = aux;
+
+            }
+        }
+        
+    }
+
+    // orden el objeto de personas por el valor de su nombre,
+    // el valor del nombre sera la cantidad de letras
+    // donde las vocales valen 5
+    // y las consonates valen el valor de la edad
+    // ejemplo 
+    // juan 20              | ana 80 
+    // 20 + 5 + 5 + 20 = 50 | 5 + 80 +5 = 90 
+    public static void  sortPersonByNameValue(Person[] personas){
+
+        for(int i = 0 ; i < personas.length; i++){
+
+            int index = i;
+
+            for (int j = i+1 ; j < personas.length; j++) {
+                //comparacion para actualizar el index
+                //un if puede no tener las llaves y funciona igual 
+                //pero solo si solo tienen detro algo en una sola linea
+                if(personas[j].getValorNombre()<personas[index].getValorNombre())
+                    index = j;
+            }
+            // preguntar si el index es diferente a i 
+            // se cambiara la posicion de index a i e index es i
+
+            if(index!= i){
+                Person aux = personas[i];
+                personas[i] = personas[index];
+                personas[index] = aux;
+
+            }
+        }
+
+    }
     
 }
 // la minusculas valen mas que las mayusculas en codigo ASCCI
